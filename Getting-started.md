@@ -1,11 +1,8 @@
-# Getting Started
-
-Overview of Getting Started:
-- [Getting Started](#getting-started)
-  - [Prerequisites](#prerequisites)
-  - [Setup Windows](#setup-windows)
-  - [Generating headers](#generating-headers)
-  - [Running an example](#running-an-example)
+Table of Contents:
+- [Prerequisites](#prerequisites)
+- [Setup Windows](#setup-windows)
+- [Generating headers](#generating-headers)
+- [Running an example](#running-an-example)
 
 ## Prerequisites
 Before getting started with Wgpu, there are some necessary components that have to be installed and configured. 
@@ -43,16 +40,15 @@ In the Makefile, the header commands are prefixed by `ffi-`. [FFI](https://en.wi
 
 To generate the Wgpu header, use the following command:
 ```bash
-make ffi-wgpu
+make ffi/wgpu.h
 ```
 
 To generate the Wgpu remote header, use the following command:
 ```bash
-make ffi-wgpu-remote
+make ffi/wgpu-remote.h
 ```
 
 The headers will be located in the [ffi](https://github.com/gfx-rs/wgpu/tree/master/ffi) folder in the repository.
 
 ## Running an example
-In the Makefile, the examples are prefixed by `example-`.
 TODO
